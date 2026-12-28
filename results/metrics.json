@@ -1,0 +1,43 @@
+{
+  "cv": {
+    "logistic_regression": {
+      "cv_auc_mean": 0.806,
+      "cv_auc_std": 0.0081
+    },
+    "random_forest": {
+      "cv_auc_mean": 0.7972,
+      "cv_auc_std": 0.0106
+    },
+    "gradient_boosting": {
+      "cv_auc_mean": 0.7981,
+      "cv_auc_std": 0.01
+    }
+  },
+  "metrics": {
+    "best_model": "logistic_regression",
+    "threshold": 0.23,
+    "test_auc": 0.8122,
+    "test_average_precision": 0.5686,
+    "test_precision": 0.4365,
+    "test_recall": 0.8654,
+    "test_cost_at_threshold": 172200.0,
+    "test_cost_flag_nobody": 416000.0,
+    "test_cost_flag_everybody": 296000.0,
+    "churn_rate_test": 0.26,
+    "n_test": 4000,
+    "top20pct_contacted_reach_share": 0.4538,
+    "permutation_importance": {
+      "contract": 0.103,
+      "tenure_months": 0.0689,
+      "support_calls_6m": 0.0282,
+      "monthly_charges": 0.0142,
+      "late_payments_12m": 0.0118,
+      "age": 0.0048,
+      "num_services": 0.004,
+      "payment_method": 0.0027,
+      "has_partner": 0.0016,
+      "paperless_billing": 0.0013,
+      "internet_service": 0.0002
+    }
+  }
+}

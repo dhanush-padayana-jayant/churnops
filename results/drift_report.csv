@@ -1,0 +1,12 @@
+feature,psi,status
+monthly_charges,0.44910574236005935,SIGNIFICANT
+support_calls_6m,0.38064285320121405,SIGNIFICANT
+age,0.31113278435807734,SIGNIFICANT
+tenure_months,0.005883911827968976,stable
+paperless_billing,0.001545567211472402,stable
+payment_method,0.0014689937800712813,stable
+contract,0.0008486047801558835,stable
+num_services,0.0007854372556177786,stable
+internet_service,0.0004055590555734418,stable
+late_payments_12m,0.00034288346575451253,stable
+has_partner,0.00010020375441723063,stable
